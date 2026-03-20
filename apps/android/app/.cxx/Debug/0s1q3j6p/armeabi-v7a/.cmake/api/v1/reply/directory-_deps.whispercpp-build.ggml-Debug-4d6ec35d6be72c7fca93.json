@@ -1,0 +1,105 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"install"
+		],
+		"files" : 
+		[
+			"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 333,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 334,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 402,
+				"parent" : 0
+			}
+		]
+	},
+	"installers" : 
+	[
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/armeabi-v7a/libggml.so"
+			],
+			"targetId" : "ggml::@8dc812d35f23b3704781",
+			"targetIndex" : 0,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 1,
+			"component" : "Unspecified",
+			"destination" : "include",
+			"paths" : 
+			[
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-cpu.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-alloc.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-backend.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-blas.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-cann.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-cpp.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-cuda.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-opt.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-metal.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-rpc.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-sycl.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-vulkan.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-webgpu.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/ggml-zendnn.h",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml/include/gguf.h"
+			],
+			"type" : "file"
+		},
+		{
+			"backtrace" : 2,
+			"component" : "Unspecified",
+			"destination" : "lib",
+			"paths" : 
+			[
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/armeabi-v7a/libggml-base.so"
+			],
+			"targetId" : "ggml-base::@8dc812d35f23b3704781",
+			"targetIndex" : 1,
+			"type" : "target"
+		},
+		{
+			"backtrace" : 3,
+			"component" : "Unspecified",
+			"destination" : "lib/cmake/ggml",
+			"paths" : 
+			[
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-build/ggml/ggml-config.cmake",
+				"/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-build/ggml/ggml-version.cmake"
+			],
+			"type" : "file"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "_deps/whispercpp-build/ggml",
+		"source" : "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/armeabi-v7a/_deps/whispercpp-src/ggml"
+	}
+}

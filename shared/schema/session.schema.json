@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://listen.local/schema/session.schema.json",
+  "title": "Listen Session",
+  "type": "object",
+  "required": ["id", "startedAt", "device", "sources", "segments", "exports"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "startedAt": { "type": "string", "format": "date-time" },
+    "endedAt": { "type": "string", "format": "date-time" },
+    "device": {
+      "type": "object",
+      "required": ["platform", "appVersion"],
+      "properties": {
+        "platform": { "type": "string", "enum": ["mac", "android"] },
+        "model": { "type": "string" },
+        "appVersion": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/sourceTrack" }
+    },
+    "segments": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/transcriptSegment" }
+    },
+    "exports": {
+      "type": "object",
+      "properties": {
+        "txt": { "type": "string" },
+        "json": { "type": "string" },
+        "srt": { "type": "string" },
+        "vtt": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "transcriptionRun": { "$ref": "#/$defs/transcriptionRun" },
+    "takeaways": { "$ref": "#/$defs/takeaways" },
+    "qualityFlags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["empty", "noisy", "interrupted", "low-confidence"]
+      }
+    }
+  },
+  "$defs": {
+    "sourceTrack": {
+      "type": "object",
+      "required": ["id", "rawPath", "asrInputPath", "sampleRateHz", "channels", "offsetMs"],
+      "properties": {
+        "id": { "type": "string", "enum": ["mic", "system"] },
+        "rawPath": { "type": "string", "minLength": 1 },
+        "asrInputPath": { "type": "string", "minLength": 1 },
+        "sampleRateHz": { "type": "integer", "minimum": 1 },
+        "channels": { "type": "integer", "minimum": 1 },
+        "offsetMs": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": false
+    },
+    "transcriptSegment": {
+      "type": "object",
+      "required": ["source", "startMs", "endMs", "text"],
+      "properties": {
+        "source": { "type": "string", "enum": ["mic", "system"] },
+        "startMs": { "type": "integer", "minimum": 0 },
+        "endMs": { "type": "integer", "minimum": 0 },
+        "speaker": { "type": "string" },
+        "text": { "type": "string" },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+      },
+      "additionalProperties": false
+    },
+    "transcriptionSourceRun": {
+      "type": "object",
+      "required": ["source", "audioDurationMs", "wallTimeMs", "segmentCount"],
+      "properties": {
+        "source": { "type": "string", "enum": ["mic", "system"] },
+        "audioDurationMs": { "type": "integer", "minimum": 0 },
+        "wallTimeMs": { "type": "integer", "minimum": 0 },
+        "peakRssBytes": { "type": "integer", "minimum": 0 },
+        "segmentCount": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": false
+    },
+    "transcriptionRun": {
+      "type": "object",
+      "required": ["modelName", "chunkMs", "overlapMs", "sourceRuns", "totalWallTimeMs"],
+      "properties": {
+        "modelName": { "type": "string", "minLength": 1 },
+        "chunkMs": { "type": "integer", "minimum": 1 },
+        "overlapMs": { "type": "integer", "minimum": 0 },
+        "sourceRuns": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/transcriptionSourceRun" }
+        },
+        "totalWallTimeMs": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": false
+    },
+    "takeaways": {
+      "type": "object",
+      "required": ["title", "summary", "bullets", "actionItems", "decisions", "openQuestions", "tags"],
+      "properties": {
+        "title": { "type": "string" },
+        "summary": { "type": "string" },
+        "bullets": { "type": "array", "items": { "type": "string" } },
+        "actionItems": { "type": "array", "items": { "type": "string" } },
+        "decisions": { "type": "array", "items": { "type": "string" } },
+        "openQuestions": { "type": "array", "items": { "type": "string" } },
+        "tags": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

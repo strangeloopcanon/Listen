@@ -1,0 +1,30 @@
+{
+  "name": "listen",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.11.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test shared/schema/test/*.test.mjs",
+    "models:list": "node tools/model-manager/list-models.mjs",
+    "models:download": "node tools/model-manager/download-model.mjs",
+    "summary:dry-run": "node cloud/provider/src/index.mjs",
+    "clean": "bash tools/clean-workspace.sh",
+    "doctor:mac": "bash tools/doctor-mac.sh",
+    "verify:mac": "bash tools/verify-mac.sh",
+    "package:mac": "bash tools/package-mac-test-app.sh",
+    "package:mac:test": "bash tools/package-mac-test-app.sh",
+    "install:mac": "bash tools/rebuild-mac-test-app.sh",
+    "refresh:mac": "bash tools/rebuild-mac-test-app.sh",
+    "refresh:mac:test": "bash tools/rebuild-mac-test-app.sh",
+    "run:mac": "bash tools/run-mac-app.sh",
+    "doctor:android": "bash tools/doctor-android.sh",
+    "bootstrap:android": "bash tools/bootstrap-android-brew.sh",
+    "verify:android": "bash tools/verify-android.sh",
+    "build:android": "bash tools/build-android-app.sh",
+    "install:android": "bash tools/install-android-debug.sh"
+  }
+}

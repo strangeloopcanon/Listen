@@ -1,0 +1,107 @@
+{
+  "buildFiles": [
+    "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/x86/_deps/whispercpp-src/CMakeLists.txt",
+    "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/x86/_deps/whispercpp-src/ggml/CMakeLists.txt",
+    "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/x86/_deps/whispercpp-src/ggml/src/CMakeLists.txt",
+    "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/x86/_deps/whispercpp-src/ggml/src/ggml-cpu/CMakeLists.txt",
+    "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/x86/_deps/whispercpp-src/src/CMakeLists.txt",
+    "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/src/main/cpp/CMakeLists.txt",
+    "/Users/rohit/Documents/Workspace/Coding/Listen/native/asr/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/rohit/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/rohit/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "ggml::@8dc812d35f23b3704781": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "ggml",
+      "output": "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml.so",
+      "runtimeFiles": [
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml-cpu.so",
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml-base.so"
+      ]
+    },
+    "ggml-base::@8dc812d35f23b3704781": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "ggml-base",
+      "output": "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml-base.so",
+      "runtimeFiles": []
+    },
+    "ggml-cpu::@8dc812d35f23b3704781": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "ggml-cpu",
+      "output": "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml-cpu.so",
+      "runtimeFiles": [
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml-base.so",
+        "/Users/rohit/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/lib/clang/18/lib/linux/i386/libomp.so"
+      ]
+    },
+    "listen-asr-cli::@6d8f7ffa51df945f8afa": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "listen-asr-cli",
+      "output": "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/listen-asr-cli",
+      "runtimeFiles": [
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libwhisper.so",
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml.so",
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml-cpu.so",
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml-base.so"
+      ]
+    },
+    "listen_asr::@6d8f7ffa51df945f8afa": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "listen_asr",
+      "output": "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/x86/listen_asr/liblisten_asr.a"
+    },
+    "listen_jni::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "listen_jni",
+      "output": "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/liblisten_jni.so",
+      "runtimeFiles": [
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libwhisper.so",
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml.so",
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml-cpu.so",
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml-base.so"
+      ]
+    },
+    "whisper::@1c8dd6753170a826aa63": {
+      "toolchain": "toolchain",
+      "abi": "x86",
+      "artifactName": "whisper",
+      "output": "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libwhisper.so",
+      "runtimeFiles": [
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml.so",
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml-cpu.so",
+        "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/build/intermediates/cxx/Debug/0s1q3j6p/obj/x86/libggml-base.so"
+      ]
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/rohit/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/rohit/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [
+    "c"
+  ],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}

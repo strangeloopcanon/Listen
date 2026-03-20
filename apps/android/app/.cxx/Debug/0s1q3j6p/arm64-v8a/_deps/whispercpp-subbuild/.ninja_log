@@ -1,0 +1,21 @@
+# ninja log v5
+0	37	1773783242727518933	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-mkdir	6a30212c4ad8f6f4
+0	37	1773783242727518933	/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-mkdir	6a30212c4ad8f6f4
+37	9953	1773783252643698777	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-download	35288db08fdc77a2
+37	9953	1773783252643698777	/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-download	35288db08fdc77a2
+9953	9994	0	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-update	9676439b2493ca0d
+9953	9994	0	/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-update	9676439b2493ca0d
+9994	10006	1773783252697101194	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-patch	d35530f5f70ff58d
+9994	10006	1773783252697101194	/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-patch	d35530f5f70ff58d
+10006	10018	1773783252709066565	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-configure	c94cbcb10817f84
+10006	10018	1773783252709066565	/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-configure	c94cbcb10817f84
+10018	10031	1773783252721652271	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-build	a25d9ec172676784
+10018	10031	1773783252721652271	/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-build	a25d9ec172676784
+10031	10043	1773783252734213810	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-install	64d4828adb3ac61e
+10031	10043	1773783252734213810	/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-install	64d4828adb3ac61e
+10043	10055	1773783252746367807	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-test	c7c8d5ab10869586
+10043	10055	1773783252746367807	/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-test	c7c8d5ab10869586
+10055	10072	1773783252762611482	CMakeFiles/whispercpp-populate-complete	42cb5fcba4d09172
+10055	10072	1773783252762611482	whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-done	42cb5fcba4d09172
+10055	10072	1773783252762611482	/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/arm64-v8a/_deps/whispercpp-subbuild/CMakeFiles/whispercpp-populate-complete	42cb5fcba4d09172
+10055	10072	1773783252762611482	/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/0s1q3j6p/arm64-v8a/_deps/whispercpp-subbuild/whispercpp-populate-prefix/src/whispercpp-populate-stamp/whispercpp-populate-done	42cb5fcba4d09172

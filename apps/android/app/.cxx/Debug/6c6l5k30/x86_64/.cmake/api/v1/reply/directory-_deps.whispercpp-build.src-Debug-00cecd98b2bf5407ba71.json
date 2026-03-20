@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "_deps/whispercpp-build/src",
+		"source" : "/Users/rohit/Documents/Workspace/Coding/Listen/apps/android/app/.cxx/Debug/6c6l5k30/x86_64/_deps/whispercpp-src/src"
+	}
+}

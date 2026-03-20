@@ -1,0 +1,38 @@
+{
+  "defaultModelId": "ggml-small.en-q5_1",
+  "models": [
+    {
+      "id": "ggml-base.en",
+      "description": "English baseline model for fast local transcription.",
+      "filename": "ggml-base.en.bin",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.en.bin",
+      "sha256": "",
+      "recommendedFor": ["mac-benchmark", "android-baseline"]
+    },
+    {
+      "id": "ggml-small.en",
+      "description": "Higher-accuracy English model for Apple Silicon desktops.",
+      "filename": "ggml-small.en.bin",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.en.bin",
+      "sha256": "",
+      "recommendedFor": ["mac-default"]
+    },
+    {
+      "id": "ggml-small.en-q5_1",
+      "description": "Quantized small English model with a better mobile footprint.",
+      "filename": "ggml-small.en-q5_1.bin",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-small.en-q5_1.bin",
+      "sha256": "",
+      "recommendedFor": ["android-default"]
+    },
+    {
+      "id": "ggml-large-v3-turbo",
+      "description": "Desktop high-accuracy mode for explicit opt-in.",
+      "filename": "ggml-large-v3-turbo.bin",
+      "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-large-v3-turbo.bin",
+      "sha256": "",
+      "recommendedFor": ["mac-high-accuracy"]
+    }
+  ]
+}
+

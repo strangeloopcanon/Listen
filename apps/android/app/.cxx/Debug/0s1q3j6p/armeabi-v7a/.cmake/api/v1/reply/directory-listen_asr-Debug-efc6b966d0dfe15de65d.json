@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "listen_asr",
+		"source" : "/Users/rohit/Documents/Workspace/Coding/Listen/native/asr"
+	}
+}
